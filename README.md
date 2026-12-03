@@ -1,4 +1,4 @@
-# Hola, soy Isaac Avila 👋
+# Hola, soy Isaac Avila
 
 Desarrollador de software en **[Inspiracode](https://github.com/inspiraCode)** desde 2024 y estudiante.
 Trabajo sobre todo con **TypeScript** (Next.js, NestJS), **Kotlin** para Android y, en mis proyectos
@@ -18,7 +18,7 @@ aplicados al trabajo de programación y entender cómo funcionan las cosas por d
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat&logo=graphql&logoColor=white)
 ![Unity](https://img.shields.io/badge/Unity-000000?style=flat&logo=unity&logoColor=white)
 
-## 💼 Experiencia en Inspiracode
+## Experiencia en Inspiracode
 
 La mayor parte de mi trabajo está en repositorios privados de la empresa. A grandes rasgos:
 
@@ -35,7 +35,7 @@ La mayor parte de mi trabajo está en repositorios privados de la empresa. A gra
 En el día a día: pruebas unitarias y e2e (Jest, Vitest, Playwright, Maestro), revisión de código,
 Docker y trabajo con agentes de IA en paralelo.
 
-## 🚀 Proyectos destacados
+## Proyectos destacados
 
 | Proyecto | Descripción | Stack |
 | --- | --- | --- |
@@ -44,7 +44,7 @@ Docker y trabajo con agentes de IA en paralelo.
 | [**juego-c**](https://github.com/IsaacAvila29/juego-c) | Prototipo de juego 3D en C puro, sin motor gráfico: renderer propio, carga de modelos glTF, cámara y colisiones. Inspirado en el decomp de Super Mario 64. | C · SDL3 · OpenGL |
 | [**proyecto-integrador-final**](https://github.com/IsaacAvila29/proyecto-integrador-final) | Visualizador de búsqueda por interpolación sobre 10,000 usuarios, con mediciones de rendimiento según la distribución de los datos. | Next.js · TypeScript |
 
-## 📚 Escuela
+## Escuela
 
 - [**teoria_computacion**](https://github.com/IsaacAvila29/teoria_computacion): autómatas, expresiones regulares y complejidad.
 - [**analisis-algoritmos**](https://github.com/IsaacAvila29/analisis-algoritmos): ejercicios en C++ y Python con medición de tiempos.
